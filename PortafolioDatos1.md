@@ -382,16 +382,116 @@ Processors use stacks intensively
 Compilers use stacks to interpret the programming language expressions
 
 
+Las pilas tienen tres operaciones principales:
+Pop: remueve el elemento de la parte de arriba.
+Push: agrega un nuevo elemento.
+Peek: obtiene un elemento pero no lo elimina.
+
+Estas formas son las únicas para poder atravesar uo recorrer una pila.
+
+**Cola**
+Es similar a la pila pero sigue  FIFO(First in , First out).
+Es usado como abstracción de muchas situaciones de la vida real.
+Operaciones de cola
+Enqueue: Agrega un elemento the rar de la cola.
+Dequeue: Remueve un elemento del principio.
+Peek: Obtiene el elemento del principio sin removerlo
+
+**Colas de prioridad**
+Son estructuras de datos mas especializadas que una cola o una pila.
+Es una herramienta eficiente en un numero sorprendente de situaciones.
+
+Como una cola normal este tiene un frente y un rear. Los elementos son recorridos desde el frente 
+
+An item with the lowest key is always at the front, items are inserted in the proper position to maintain order.
+
+**Algoritmos**
+
+Un algoritmo es un proceso infinito de pasos precisos para resolver un problema.
+
+Características:
+
+-Finito: Termina después de un numero finito de pasos.
+-Indefinido: Cada paso es precisamente definido.
+-Has a well defined input
+-Son efectivos
+-Determinista
+-Tiene una salida
+-Son efectivos
+
+Qué es un algoritmo de análisis?
+
+Es un metodo para estimar el recurso
+
+Para que analizar un algoritmo:
+
+* Para descubrir caracteristicas de un algoritmo en orden o evaluar la idoneidad por varias aplicaciones.
+* Comparar un algoritmo con otro con la misma aplicación 
+* Clasificar problemas y algoritmos por dificultad
+* Mejorar la compresión, mejorar implementaciones y algoritmos.
+
+Factores que afectan el runtime
+
+* Computer system(CPU, Memoria, Disco)
+* Compilador
+* Lenguaje de programación
+* Sistema operativo
+* Desarrollador
+* Tamaño de entrada
+* Aplicaciones que corren en la computadora
+
+Características de interes
+
+* Tiempo(CPU)
+* Espacio en memoria 
+* Que tanto espacio requerimos
+* Ancho de banda
+* Espacio en el disco
+* Dispositivos de periferia 
+* Cualquier recurso en la computadora
+
+Buenas medidas, Malas medidas:
+
+* Empiricas: 
+Benchmark
+* Simulational:
+Simulated Data
+Test Cases
+* Analytical:
+Mathematical Model(time & Space)
+
+Computational Complexity
+
+Classifies computational problems according their difficulty
+Time complexity
+Space Complexity
+
+Time complexity
+•Classifies the amount of time taken by an algorithm
+•Focus on dominant operations, the ones which  perform more ”primitive” operations
+CPU Performance
+•Cycles per instruction
+•Instructions per cycle
+•Instruction per second
+•Elementary instruction vs Composed instructions
+
+Constant Time Instructions 
+-Basic Arithmetic Operators
+-Bitwise operators
+-Logical operators
+-Jumps
+
+Best, worst and average
+
+-Best case scenario: resource usage at least
+-Worst case Scenario: resource usage at most
+-Average case scenario: resource usage on average
 
 
-                     
+Big-O notation 
 
-
-
-
-
-
-
+Work can be calculated as a function of the size of the input to the algorithm
+It is possible to express an approximation of this function using a mathematical notation called order of magnitude or Big-O
 
 
 
