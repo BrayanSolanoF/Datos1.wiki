@@ -493,6 +493,45 @@ Big-O notation
 Work can be calculated as a function of the size of the input to the algorithm
 It is possible to express an approximation of this function using a mathematical notation called order of magnitude or Big-O
 
+11/09/2019
 
+Selection sort:
 
+Tenemos una lista de nombres y preguntamos en que parte ponerlo en orden alfabético.
+Encuentre el nombre que viene primero en orden alfabético y escriba una segunda hoja de papel.
 
+Tache el nombre en la lista original.
+Continúe el ciclo hasta que todos los nombres en la lista original hayan sido tachados y escritos en la segunda lista, que está ordenada.
+Mantener un segundo elemento listo f implica usin más memoria.
+
+Un ligero ajuste implica el intercambio de elementos:
+A medida que "tacha" elementos de la lista original, se abre un espacio libre
+Cambie el elemento encontrado con la posición "actual".
+
+Algoritmo de la burbuja
+
+No es muy eficiente.
+Organice la siguiente línea de niños por su altura (ascendente) pero solo puede ver dos niños adyacentes al mismo tiempo
+
+Comience en el extremo izquierdo de la línea y compare a los dos niños en la posición 0 y 1.
+
+Si el de la izquierda es más alto, los intercambias
+
+Si el de la derecha es más alto, no haga nada.
+
+Muévase sobre una posición y compare a los niños en las posiciones 1 y 2.
+
+Continúa hasta llegar al extremo derecho.
+En este punto, sabes que el niño más alto está en el extremo derecho. A medida que el algoritmo progresa, los ítems de los biggets "burbujean" hasta el final de la matriz.
+
+13/09/2019
+
+Insertion Sort
+
+-Arrange the following line of kids by its height(ascending).
+
+Shell Sort
+
+-Proposed by DonaldL. Shell
+-Based on insertion sort, but adds a new feature that dramatically improves its performance.
+-Good for medium-sized arrays(up to a few thousand items)
