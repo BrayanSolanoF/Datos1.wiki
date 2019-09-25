@@ -535,3 +535,10 @@ Shell Sort
 -Proposed by DonaldL. Shell
 -Based on insertion sort, but adds a new feature that dramatically improves its performance.
 -Good for medium-sized arrays(up to a few thousand items)
+
+25/09/2019
+
+MergeSort
+
+Merge sort first divides the array into equal halves and then combines them in a sorted manner
+
