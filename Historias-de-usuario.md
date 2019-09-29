@@ -15,11 +15,11 @@ False
 * 12#Como usuario quiero obtener una salida de mi circuito
 
 `Features`
-##GUI
+* GUI
 1,2,5,8,9,10
-##Componentes Lógicos
+* Componentes Lógicos
 3,4,5,8
-##Componentes guardados
+* Componentes guardados
 6,7
-##Simulación del circuito
+* Simulación del circuito
 11,12
