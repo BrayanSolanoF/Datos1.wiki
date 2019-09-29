@@ -1,4 +1,6 @@
 `UserStories`
+***
+
 * 1#Como usuario quiero tener una paleta con las compuertas
 * 2#Como usuario quiero imágenes de cada compuerta para utilizarlas por separado
 * 3#Como usuario quiero utilizar dos tipos de entradas:
@@ -15,6 +17,8 @@ False
 * 12#Como usuario quiero obtener una salida de mi circuito
 
 `Features`
+***
+
 * GUI
 1,2,5,8,9,10
 * Componentes Lógicos
