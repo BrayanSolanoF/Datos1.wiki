@@ -542,3 +542,10 @@ MergeSort
 
 Merge sort first divides the array into equal halves and then combines them in a sorted manner
 
+02/10/2019
+
+QuickSort
+RadixSort
+* Uses a different approach to the rest of algorithms.
+* Other algorithms see the 🔑 of each element as an atomic unit.
+* Radix sort disassembles the 🔑 into digits and arranges the data items according to the value of the digits.
