@@ -549,3 +549,15 @@ RadixSort
 * Uses a different approach to the rest of algorithms.
 * Other algorithms see the 🔑 of each element as an atomic unit.
 * Radix sort disassembles the 🔑 into digits and arranges the data items according to the value of the digits.
+
+
+09/10/2019
+
+Binary Search 
+
+* Finds a number in a sorted array
+* Compares the input element with the middle of the array.
+* If the input element matches, return the index to chat element.
+* Otherwise, runs the algorithm with the right or left subarray, depending if the input key is greater or less than the middle element.
+* Array mus be sorted
+* O(log(N))
