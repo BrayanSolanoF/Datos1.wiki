@@ -561,3 +561,14 @@ Binary Search
 * Otherwise, runs the algorithm with the right or left subarray, depending if the input key is greater or less than the middle element.
 * Array mus be sorted
 * O(log(N))
+* Para aplicar este algoritmo debo tener ordenado el array
+
+Hashing
+
+* A hash value also called a message digest is a number generated from a string of text.
+* Maps large sets of data to small sets
+* It's fast search method
+* Transforms keys to indexes
+* Tiene problemas de colisiones
+* Like two or more keys with the same index
+
