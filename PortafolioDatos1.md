@@ -572,3 +572,110 @@ Hashing
 * Tiene problemas de colisiones
 * Like two or more keys with the same index
 
+16/10/2019
+
+Good Measures & Bad Measures
+
+CPU PERFORMANCE
+Constant Time Instructions
+* Basic Arithmetic Operators
+
+Best, worst & average
+* Best case scenario: resource usage at least
+* Worst case scenario: resource usage at most
+* Average case scenario resource usage on average
+
+Big-O-Notation
+
+Usamos la notación Θ grande para acotar de manera asintótica el crecimiento de un tiempo de ejecución a que esté dentro de factores constantes por arriba y por abajo. A veces queremos acotar solo por arriba.
+
+Constant Time: O(1)
+* Assigning a value to some variable
+* Inserting an element in an array
+* Determining if a binary number is even or odd
+* Retrieving element I from an array
+
+Logarithmic Time: O(Log n)
+* Logarithmic time grows slower as n grows
+* Some common examples pf logarithmic time are:
+Binary search
+
+Insert or delete an element into a heap
+
+Linear Time: O(n)
+The loop executes N times
+* Assume the statement inside the loop is O(1)
+* The total time for the loop is N*O(1) which equals O(N) also known as linear time
+
+Linearithmic Time: O(n*Log n)
+
+* Linearithmic algorithms are capable If good performance with very large data sets.
+* Some examples of linearithmic algorithms are: Heapsort, MergeSort, QuickSort.
+
+Quadratic Time: O(n**2)
+
+Some extra examples of quadratic time are:
+* Performing linear search in a matrix.
+* Time complexity of QuickSort which is highly.
+* InsertionSort
+
+Hierarchical Data Structure (Arboles y Grafos)
+
+What is a tree
+
+* A tree is one of the fundamental data storage structure used in programming 
+* It combines the advantages of an ordered array and a linked list(Fast searches & Fast insertion and deletion)
+
+A tree consists of nodes connected by edges(aristas). Nodes are represented as circles and the edges as lines connecting the circles.
+
+* Just like in linked lists, nodes are omposed of data and references(edges) to other nodes
+* Given that trees are mathematical entities there is many theoretical knowledge about trees
+* Trees are small on top and large on the bottom. like inverted real life trees.
+* There are many types of trees:
+
+Binary trees
+
+Heap trees
+
+AVL
+
+SPLAY
+
+B, B+, B*
+
+Expression Trees
+
+N-array Trees
+
+* Implement file systems
+* Organizate data that needs to be search
+* In databases, data is stored as B trees or any of its variations
+* Compression algorithms 
+* Compilers use trees to represent syntactic expressions
+
+Tree terminology 
+
+"Walking" from node to node results in a sequence of nodes, this is called path
+
+The node at the top of the tree is called the root. There is only one root.
+
+Ant node(except the root) has exactly one edge running upward to another node.
+
+Any node may have one or more lines running downward to other nodes. These nodes below are called children.
+
+A node that has no children is called a leaf
+
+Any node can be considered to be the root of a subtree 
+
+Nodes with the same parent are called siblings 
+
+The length of a path is the number of edges on the path. There is a path of length zero from every node to itself
+
+The depth of a bode is the length pf the unique path from the root to the node
+
+Root is at a depth zero
+
+The height of a node is the length of the longest path from the node to a leaf
+
+
+
