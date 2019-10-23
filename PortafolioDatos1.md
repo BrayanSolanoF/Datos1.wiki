@@ -677,5 +677,22 @@ Root is at a depth zero
 
 The height of a node is the length of the longest path from the node to a leaf
 
+23/10/2019
 
+* Depending on the insertion order, a tree can become unbalanced.
+* Delete Operation: When the node is a leaf, is as simple as deleting that node.
+* When the node has one child, the parent has to adjust its link to bypass node
+* Is a Binary search tree with a balance condition. This condition is easy to maintain ensuring that the depth of the tree is.
+* In the AVL context, the height of a tree is the maximum level of a tree plus one.
+* A null tree has a height of zero.
+* Balancear un árbol me ayuda a tener búsquedas en menor tiempo.
+
+Insert Operation 
+
+* Inserting a new node can result in a violation of the AVL condition 
+* After the insertion, only nodes that are on the path from the insertion point to the new.
+* Follo the same process as the binary  search algorithm. New node is added as a leaf with a balance facto of 0.
+* Backtrack the path to recalculate the balance factor
+* Only the nodes in the search path could have change its value.
+* * * 
 
