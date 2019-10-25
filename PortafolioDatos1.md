@@ -701,7 +701,6 @@ Tipos de rotación de arboles AVL
 * Simple Rotation
 
 
-
 * Zig-Zig and Zag-Zag
 
 * Zig-Zag
