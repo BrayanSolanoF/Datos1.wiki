@@ -687,6 +687,7 @@ The height of a node is the length of the longest path from the node to a leaf
 * A null tree has a height of zero.
 * Balancear un árbol me ayuda a tener búsquedas en menor tiempo.
 
+AVL TREE
 Insert Operation 
 
 * Inserting a new node can result in a violation of the AVL condition 
@@ -694,5 +695,16 @@ Insert Operation
 * Follo the same process as the binary  search algorithm. New node is added as a leaf with a balance facto of 0.
 * Backtrack the path to recalculate the balance factor
 * Only the nodes in the search path could have change its value.
-* * * 
+
+Tipos de rotación de arboles AVL
+
+* Simple Rotation
+
+
+
+* Zig-Zig and Zag-Zag
+
+* Zig-Zag
+
+
 
