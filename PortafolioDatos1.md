@@ -696,14 +696,55 @@ Insert Operation
 * Backtrack the path to recalculate the balance factor
 * Only the nodes in the search path could have change its value.
 
-Tipos de rotación de arboles AVL
+**Splay Tree**
 
 * Simple Rotation
 
+The simple tree rotation used in AVL trees and treaps is also applied at the root of the splay tree, moving the splayed node x up to become the new tree root. Here we have A < x < B < y < C, and the splayed node is either x or y depending on which direction the rotation is. It is highlighted in red.
 
 * Zig-Zig and Zag-Zag
 
+Lower down in the tree rotations are performed in pairs so that nodes on the path from the splayed node to the root move closer to the root on average. In the "zig-zig" case, the splayed node is the left child of a left child or the right child of a right child ("zag-zag").
+
 * Zig-Zag
+
+In the "zig-zag" case, the splayed node is the left child of a right child or vice-versa. The rotations produce a subtree whose height is less than that of the original tree. Thus, this rotation improves the balance of the tree. In each of the two cases shown, y is the splayed node:
+
+**Splay tree operations**
+
+`Insertion`
+
+When an item is inserted, a splay is performed 
+
+`Find`
+
+The last accessed during the search is splayed
+
+`FindMin and FinMax`
+
+Perform a splay after the success 
+
+`DeleteMin`
+
+`DeleteMax`
+
+`Remove`
+
+**Heap Tree**
+
+In a previous topic, we learned about priority queues
+
+Traditionally a priority queue can be implemented with arrays or linked lists
+
+A heap is a binary tree with the following characteristics 
+* It is complete 
+* Implemented as an array
+* Satisfies the heap condition 
+
+
+
+
+
 
 
 
