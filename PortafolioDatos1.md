@@ -743,7 +743,35 @@ A heap is a binary tree with the following characteristics
 
 
 
+01/11/2019
 
+**HEAP**
+
+Los arboles Heap son estrictamente binarios
+Buscar formulas del heap para ver quien es padre y etc.
+
+Removal Operation 
+
+Removes the node with the maximum key
+The maximum key is always the root, so it is easy to find
+
+Insertion 
+Siempre se hace al final
+
+
+**N-ary tree**
+
+As the name implies, in a n-ary tree, each node can have an arbitrary number of children 
+Are definitely harder to implement than binary trees
+Also called non-binary tress
+
+How to access the children of a tree
+Provide access to the left most child and from that node, provide access to the next sibling to the right
+
+**B trees**
+
+The trees we have seen so far assume that the entire data structures is in the main memory of the machine
+When the data grows, it has to be kept in the disk (at least part of it)
 
 
 
