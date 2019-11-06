@@ -774,5 +774,82 @@ The trees we have seen so far assume that the entire data structures is in the m
 When the data grows, it has to be kept in the disk (at least part of it)
 
 
+A B-tree of order m, is a m-ary tree with the following properties:
+* Property #1 - If the root node is a non leaf node, then it must have a maximum of m branches, but not less than 2 children.
+* Property #2 - All non leaf nodes(except the root) have between m/2 and m children.
+* Property #3 - A non leaf node with n-1 keys must have n number of children 
+* Property #4 - All nodes, except the root, must have at least [m/2]-1 keys and a maximum  of m-1 keys.
+* Property #5 - All the key values within a node must be in ascending order.
+* Property #6 - All the leaf nodes must be at same level.
+
+A B-tree is always perfectly balanced 
+
+Nodes are usually called pages
+
+The purpose of a B-tree is to reduce tree depth, reducing the disk access.
+
+Keep in mind that B-Tree grow upwards, from the root.
+
+In summary, the insert involves:
+* Search the key to insert in the tree. There will be a search path determined by the keys in the pages.
+* If the key is not in the in tree, search path will end in a leave
+* If the leaf is not full, the insertion is possible 
+* If the leaf is full, split starts to happen.
+
+Spliting a node involves:
+* Separate the node in halves in the same level
+* Mid key goes upward in the search path repeating the insertion process in the in the precedent node.
+* The ascension of the mid key can propagate up to the root.
+
+Delete Operation 
+
+* Deletion is analogous to insertion but a little more complicated
+* Must ensure that a node don't get too small during deletion (only root is allowed to have less than m/2 keys)
+* There are 3 cases for deleting a key 
+
+
+What is a B+ Tree
+
+Advantages of a B+ Tree
+* Records can be fetched in equal number of disk accesses.
+* Height of the tree remains balanced and less as compare to B tree.
+* We can access the data stored in a B+ tree sequentially as well as directly.
+* Keys are used for indexing.
+* Faster search queries as the data is stored only on the leaf nodes.
+
+B Tree VS B Tree +
+
+insertar tabla de comparación aqui 
+
+https://www.javapoint.com/b-plus-tree
+
+What is a B* Tree?
+
+Is a variation of a B-Tree
+* Every node except the root has at most m children
+* Every node except for the root and the leaves, has at least(2m-1)/3 children
+* The root has at least 2 and most2[(2m-2)/3] + 1 children 
+* All leaves are on the same level
+* A non leaf node with k children contains k-1 keys
+
+Uses space more efficiently, but the insertion process is slower
+
+**Expression Trees**
+
+An important application of the binary trees are expression trees
+
+An expression is a sequence of tokens(lexical components that follow a set of specific rules)
+
+Think of a token as an operator or keyword in a programming language 
+
+An expression tree is a binary tree with the following properties:
+* Each leaf is an operand
+* The root and internal nodes are nodes are operators
+* Every subtree is a subexpression which its root is an operator
+
+Mostly used in compilers to represent the programming language expressions in memory
+
+
+
 
 
