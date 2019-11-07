@@ -1,158 +1,186 @@
-Welcome to the Datos1 wiki!!
-
 **Introducción a la programación orientada a objetos**
 
-What is an object ?
+`Que es un objeto?`
 Es algo compuesto, con características propias y se define en base a la clase.
-Everywhere you look in the real world, you see things or objects
-Pueden ser plants, Animals, Cars or Houses
-Now describe it !
-Atributos:
-The car is:
--Black es un atributo
--Has doors that open upward atributo
-Métodos:
-The car can:
--Accelerate
--Break
+Cualquier cosa que usted ve en el mundo, usted puede ver cosas u objetos.
+Pueden ser plantas, Animales, vehículos o casas.
 
-**Programming Paradigm**
+`Atributos:`
+El carro es:
+-Negro por lo tanto el color es un atributo
+-Tiene puertas que se abren de cierta forma, eso también es un atributo
 
-Fundamental style of computer programming que se clasifica en cuatro tipos de paradigmas:
+`Métodos:`
+El vehículo puede:
+-Acelerar
+-Frenar
 
-**Functional paradigm** modeled as mathematics and functions theory
--Functions are first-class citizens
--Scheme, lisp, F#
+`Conceptos importantes en programación orientada a objetos:`
+* Abstracción: Se puede ver como una vista de alto nivel, sin embargo no es una representación fiel de la realidad.
+* Encapsulacion: Puede ser privada o publica y se define como una manera en que los objetos ocultan la forma en que se implementaron sus detalles para otros objetos.
+* Clases: Es un molde para desarrollar por ejemplo el molde un cupcake, además los atributos y métodos de los objetos están basados en la clase.
+* Herencia: El hijo solo puede tener un padre, sin embargo el padre puede tener diferentes hijos. Ademas es una buena forma de reciclar código.
+* Polimorfismo: Es cuando un objeto se puede comportar de manera diferente a otro objeto. Además permite el trato de diferentes objetos de la misma manera.
+* Sobrescritura: Es cuando una subclase puede modificar los métodos herenciados de su padre.
+* Modularizacion: La modularizacion permite a un grupo lógicamente relacionado tener abstracciones.
 
-**Imperative paradigm** modeled as steps, commands and structures.
--C, C++, PHP
-Structures are first-class citizens
 
-**Logic paradigm** modeled as axioms, inference rules and queries
--Prolog
 
-**Object-oriented paradigm** modeled as objects
--Java, C++, C#, Python
--Objects are first-class citizens
 
-**What is OOP ?**
+**Paradigmas de Programación**
+Un paradigma es un estilo fundamental de programación y se clasifica en cuatro tipos de paradigmas:
 
--Models software in terms similar to those that people use to describe real-world objects
+`Paradigma Funcional`
 
--Why has the OO paradigm being so successful ?
-R/ Por el modelado del mundo real 
+Modelado mediante matemáticas y funciones teóricas 
+* Ejemplos: Scheme, lisp, F#
 
-There are some important concepts to understand OOP:
-•Abstraction: Vista de alto nivel.
-No es una representación fiel de la realidad.
-•Encapsulation: 
-Private and Public
-Objects hide the implementation details from other objects
-•Classes: Es un molde for example a cupcake mold
-Los atributos y métodos de los objetos están basados en la clase.
-•Inheritance: El hijo solo puede tener un padre, el padre diferentes hijos, clase estudiantes es hijo de clase persona
-Good way of reusing code.
-“Is a” type of relationship
-•Polymorphism: Un objeto se puede comportar de manera diferente.
-It allows to treat different objects as they were the same
-A subclass can modify the methods inherited from this parent. This is called overriding.
-•Modularity: Modularity allows to group logically related abstractions.
-Each group is a reusable module.
-Agrupar clases en una carpeta.
+`Paradigma Imperativo` 
 
-**Some Java concepts**
+Modelado mediante pasos como comandos y estructuras.
+* Ejemplos: C, C++, PHP
 
-JAVA
+
+`Paradigma Logico` 
+
+Es modelado mediante axiomas, reglas de inferencia y consultas.
+* Ejemplo: Prolog
+
+`Paradigma Orientado a Objetos`
+
+Es modelado como objetos
+* Ejemplos: Java, C++, C#, Python
+
+
+
+
+**JAVA**
+
+`Algunos conceptos de Java`
  
--JVM (Java Virtual Machine) runs on top of the hardware.
--That is what allows the portability of a Java program
--JVM es una capa intermedia
+* JVM (Maquina virtual de Java) se ejecuta en hardware de alto nivel.
+* Esto es lo que permite la portabilidad de Java como programa.
+* JVM es una capa intermedia
 
-Bytecode
-This is native code
 
-Java API
--Is composed of a lot of packages containing useful functionalities
+`API de Java`
+* Esta compuesto de un conjunto de paquetes que contienen funcionalidades útiles.
 JRE
 JDK
 IDE
 
-Que cosas se pueden programar en Java?
+`Que cosas se pueden programar en Java?`
+
 Aplicaciones de alta calidad, web y de red.
 Es muy facil encontrar bibliotecas
 
-Principales ambientes de Desarrollo para Java:
+`Principales ambientes de Desarrollo para Java:`
 
--SDK
--Netbeans
--Eclipse
--IntelliJ
+* SDK
+* Netbeans
+* Eclipse
+* IntelliJ
 
-Operadores en JAVA
+**Operadores en JAVA**
 
-Operadores Arimeticos
+`Operadores Aritméticos`
 
-A=7
-B=3
+Los operadores aritméticos en Java son los operadores que nos permiten realizar operaciones matemáticas: suma, resta, multiplicación, división y resto.
 
-Operadores de asignacion
++	Operador de Suma. Concatena cadenas para la suma de String
+-	Operador de Resta
+*	Operador de Multiplicación
+/	Operador de División
+%	Operador de Resto
 
-+=   op1 = op1+=op2
--=
-*=
-/=
-%=
+`Operadores de asignacion`
+
+El operador Java más sencillo es el operador de asignación. Mediante este operador se asigna un valor a una variable. El operador de asignación es el símbolo igual.
+
+La estructura del operador de asignación es:
+variable = valor;
+
+Así podemos asignar valores a variables de tipo entero, cadena, etc.
+
+* int numero = 3;
+* String cadena = "Hola Mundo";
+* double decimal = 4.5;
+* boolean verdad = true;
 
 
-Operadores relacionales
->
-<
-== igualdad
-!= distinto
->= Mayor o igual que 
-<= menor o igual que 
+`Operadores relacionales`
 
-Operadores logicos
-&& if (t&&t)
-|| if (t||f)
-! if (!f)
+Permiten comprobar si un valor es mayor que (operador >), menor que (operador <), mayor o igual que (>=) y menor o igual que (<=).
 
-Otros operadores
+Al final el operador lo valida entre dos valores o variables con la estructura:
 
--Operadores unarios
-C = a +-b
+vble1 > vble2
+vble1 < vble2
+vble1 >= vble2
+vble1 <= vble2
 
--Operador instanceof 
+`Operadores lógicos`
 
-Nombreobjeto instanceofNombreClase
+En Java disponemos de los operadores lógicos habituales en lenguajes de programación como son “es igual”, “es distinto”, menor, menor o igual, mayor, mayor o igual, and (y), or (o) y not (no).
 
--Operadores incrementales
-++ incremento
---Decremento
+* ==  Es igual
+* !=  Es distinto
+* <, <=, >, >=  Menor, menor o igual, mayor, mayor o igual
+* &&  Operador and (y)
+* ||  Operador or (o)
+* !   Operador not (no)
 
--Operador de concatenacion
+**Otros operadores**
+
+`Operadores Unarios`
+
+Los operadores unarios en Java son aquellos que solo requieren un operando para funcionar.
+
+* +	Operador unario suma. Indica un número positivo.
+* -	Operador unario resta. Niega una expresión.
+* ++	Operador de incremento. Incrementa el valor en 1.
+* –	Operador de decremento. Decrementa el valor en 1.
+* !	Operador de complemento lógico. Invierte el valor de un booleano
+
+
+`Operadores incrementales`
+
+Los operadores de incremento se pueden aplicar como prefijo o como sufijo.
+
+* ++ variable;
+* variable ++;
+* -- variable;
+* variable --;
+
+`Operador de concatenacion`
+
  “+”
-System.out.println(“El total es ”+ resultado + “unidades”)
 
-Tipos de datos
-Byte
-Short
-Int
-Long
-Float
-Double
-Char
-String inmutable
-Boolean
+* System.out.println(“El total es ”+ resultado + “unidades”)
+
+
+**Tipos de datos**
+
+
+* Byte
+* Short
+* Int
+* Long
+* Float
+* Double
+* Char
+* String inmutable
+* Boolean
+
 
 **Modificadores de nivel de acceso**
 
-Public: Proporciona acceso y visibilidad completqa a todos los elementos
-Protected: Brinda acceso y visibilidad a los elementos dentro de un paquete, clase o subclase pero no da visibilidad a elementos externos
-Private: Otorga acceso y visibilidad solo a elementos dentro de la misma clase
-Sin modificador: Cuando no se especifica un modificador concede
+* Public: Proporciona acceso y visibilidad completqa a todos los elementos
+* Protected: Brinda acceso y visibilidad a los elementos dentro de un paquete, clase o subclase pero no da visibilidad a elementos externos
+* Private: Otorga acceso y visibilidad solo a elementos dentro de la misma clase
+* Sin modificador: Cuando no se especifica un modificador concede
 
-Estructuras de control:
+**Estructuras de control:**
 
 IfElse y return
 
@@ -164,31 +192,35 @@ La diferencia entre while y do-while es que la sentencia del do-while se ejecuta
 
 En un while, si la condicional es falsa la primera vez, la sentencia no se ejecuta nunca
 
-Arrays: Grupo de variables relacionadas que comparten el mismo tipo y nombre.
+`Arrays:`
+
+Grupo de variables relacionadas que comparten el mismo tipo y nombre.
 Un array de una dimension se le llama Vector y al de mas de una dimension es una Matriz
 
-Operaciones con Arrays
+`Operaciones con Arrays`
 
 For (int I = 0; I <2; i++)
-	For (int j = 0;)
+
+For (int j = 0;)
 
 
-**Que es UML ?**
+**Que es un UML ?**
 
 
-Por que modelar es necesario:
+Por que es necesario modelar:
 
-•	Necesito construir un buen software
-•	Tratar de comunicar la estructura de la forma deseada
-•	Para visualizar y controlar 
-•	Para comprender el Sistema
+* Necesito construir un buen software
+* Tratar de comunicar la estructura de la forma deseada
+* Para visualizar y controlar 
+* Para comprender el sistema
 
 Un modelo es una simplificación de la realidad(Abstraccion)
 
-Hay tres tipos de UML:
-•	Modelo functional
-•	Modelo Objeto
-•	Modelo dinamico
+`Hay tres tipos de UML:`
+
+* Modelo functional
+* Modelo Objeto
+* Modelo dinamico
 
 Uno de los más communes de tipos de diagramas es el diagrama de clase
 
