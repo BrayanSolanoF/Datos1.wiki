@@ -947,3 +947,9 @@ Cada elemento contiene una lista de relaciones con otro nodo.
 Un grafo trasversal involucra visitar nodos accesibles empezando desde un nodo especifico
 
 
+`Breadth-First`
+
+Usa una cola que mantiene vertices marcados
+
+
+
