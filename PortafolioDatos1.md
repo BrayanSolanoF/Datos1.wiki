@@ -247,33 +247,41 @@ Uno de los más communes de tipos de diagramas es el diagrama de clase
 
 Por que ?
 
--Does this make sense to you?
--Have u heard the old saying: don’t reinvent the wheel?
-Is a general reusable solution to commonly occurring
-Can be thought as a good practice a proven solution for a problem
+Esto tiene sentido ?
+
+Ah escuchado usted la frase: No reinventar la rueda?
+
+Basicamente es una solution general y reusable
+
+Puede ser pensado como una buena practica para dar una solución a un problema
 
 
-Refactoring GURU
-•Iterator
-•Visitor
 
-Patterns can be classified by two criteria:
-Purpose and scope
+Los patrones de diseño pueden ser pensados bajo dos criterios:
+* Proposito
+* Alcance
 
-•Purpose reflect what a pattern does
-•Scope specifies if the pattern applies to classes or objects
+El propósito refleja lo que el patron hace.
+
+El alcance especifica si el patron aplica para las clases u objetos.
 
 
-**Creational patterns**
+`Patrones Creacionales`
 
-•Two main focuses
-Encapsulates the knowledge about which concrete classes
-Hides how instances of the classes
-Singleton:
-•Ensure that a class has one instance and provide a global point of access to it
-•Ensures that no other instance of a class can be created
-•Provides a way to access the instance
-Intention: is a creational design pattern that lets you ensure that a class has only one instance
+Tienen dos propósitos principales:
+
+Encapsular el conocimiento sobre una clase especifica.
+
+Tipos de patrones creaciones:
+
+`Singleton:`
+
+* Se asegura que la clase tiene una instancia proveen punto global de acceso
+* Se asegura que ninguna otra instancia de la clase puede ser creada
+* Provee un punto de acceso a la instancia
+`Intension:` 
+
+Es un patron de diseño creacional que permite you ensure that a class has only one instance
 Problem: 
 •Ensure that a class has just a single instance.
 •Provide a global access point to that instance.
@@ -960,6 +968,12 @@ BFS significa Breadth First Search es una técnica basada en vértices para enco
 DFS significa Profundidad Primera Búsqueda es una técnica basada en bordes. Utiliza la estructura de datos Stack, realiza dos etapas, los vértices visitados primero se insertan en stack y en segundo lugar si no hay vértices y se extraen los vértices visitados.
 
 
+![](https://github.com/BrayanSolanoF/Datos1/blob/master/687474703a2f2f7777772e6373652e756e73772e6564752e61752f7e62696c6c772f4a757374736561726368312e676966.gif)
+
+
+`Shortest-path: Dijkstra`
+
+Algoritmo Dijkstra encuentra el camino mas corto entre un nodo origen hacia todos los demás nodos en un grafo con pesos positivos.
 
 
 
