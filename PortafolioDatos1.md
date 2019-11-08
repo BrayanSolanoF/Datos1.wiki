@@ -242,10 +242,11 @@ Uno de los más communes de tipos de diagramas es el diagrama de clase
 
 `Que es un patron de diseño?`
 
-•Is a discernible regularity in the world or in a manmade design
-•One thing an expert designer know no to do is solve every problem from first principles
+* Es una regularidad discernible en el mundo o en un diseño artificial
+* Una cosa que un diseñador experto sabe que no debe hacer es resolver cada problema desde los primeros principios
 
--Why?
+Por que ?
+
 -Does this make sense to you?
 -Have u heard the old saying: don’t reinvent the wheel?
 Is a general reusable solution to commonly occurring
@@ -942,6 +943,8 @@ Una lista de adyacencia es una lista enlazada donde cada elemento representa un 
 
 Cada elemento contiene una lista de relaciones con otro nodo.
 
+![](https://github.com/BrayanSolanoF/Datos1/blob/master/graph-ajacency-list-cpp.jpg)
+
 `Grafos trasversales`
 
 Un grafo trasversal involucra visitar nodos accesibles empezando desde un nodo especifico
@@ -949,7 +952,17 @@ Un grafo trasversal involucra visitar nodos accesibles empezando desde un nodo e
 
 `Breadth-First`
 
-Usa una cola que mantiene vertices marcados
+BFS significa Breadth First Search es una técnica basada en vértices para encontrar una ruta más corta en el gráfico. Utiliza una estructura de datos Cola que sigue primero en primero. En BFS, se selecciona un vértice en un momento en que se visita y se marca, a continuación, se visita y almacena su adyacente en la cola. Es más lento que DFS.
+
+
+`Depth-First`
+
+DFS significa Profundidad Primera Búsqueda es una técnica basada en bordes. Utiliza la estructura de datos Stack, realiza dos etapas, los vértices visitados primero se insertan en stack y en segundo lugar si no hay vértices y se extraen los vértices visitados.
+
+
+
+
+
 
 
 
