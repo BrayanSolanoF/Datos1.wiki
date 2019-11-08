@@ -896,18 +896,41 @@ Un grafo G grupos fisicamente juntos o entidades conceptuales.
 Un grafo esta compuesto de:
 
 * Vertices, nodos o puntos que representan relaciones entre entidades
-* Bordes, arcos o lineas que representan relaciones entre nodos
+* Aristas, arcos o lineas que representan relaciones entre nodos
 
 Un grafo es denotado como G={V,A}
 
 Un grafo puede ser dirigido o no dirigido
 
+![](https://github.com/BrayanSolanoF/Datos1/blob/master/Geog597i_Lesson8_directedgraph.jpg)
+
 `Conceptos y definiciones`
 
-An edge puede tener un peso asociado denotando una magnitud asociada con la relación.
+Una arista puede tener un peso asociado denotando una magnitud asociada con la relación.
 
 Grafos con peso establecidos en los bordes se pueden llamar grados con peso.
 
+El grado de v es una cualidad de un nodo de un grafo. En un grafo no dirigido es el numero de aristas que contiene v
+
+En un grafo dirigido los grados internos es el numero de extremos de la cola adyacentes a v. Los grados externos es el numero de puntas de la cabeza adyacentes a v
+
+Un camino P=(V0,V1,V2,...VN) is a set of vertices que forman el camino desde V0 hasta VN
+
+Un ciclo es un camino simple que comienza y termina en un mismo nodo
+
+Un DAG es un grafo acíclico dirigido , un grafo donde no hay ciclos
+
+Un grafo esta conectado si el camino entre cualquier par de nodos que lo componen esta conectado.
+
+Un grafo esta fuertemente conectado si el grafo esta conectado y es un dígrafo
+
+`Los grafos pueden ser representados usando dos approaches diferentes:`
+
+* Usando un array bidimensional conocido como matriz adyacente
+
+* Usando una representación dinamica conocida como lista adyacente
+
+Eligiendo entre una representación o la otra depende de el tipo de array y las operaciones que se van hacer
 
 
 
