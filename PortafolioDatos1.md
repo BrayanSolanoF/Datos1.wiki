@@ -226,21 +226,21 @@ Uno de los más communes de tipos de diagramas es el diagrama de clase
 
 **Diagrama de Clase**
 
-Es conocido como vista estatica 
-Captura los objetos de la estructura 
-No contiene informacion relacionada al comportamiento dinamico
+* Es conocido como vista estatica 
+* Captura los objetos de la estructura 
+* No contiene informacion relacionada al comportamiento dinamico
 
 
-Relaciones
+`Relaciones de UML`
 
-Asociacion: Describe la conexion entre dos instancias de la clase
-Depencia: Relacion entre dos elementos del modelo 
-Generalizacion: Relacion entre especificos y descripciones mas generales, usado por herencia y polimorfismo
-Relacion: Relacion entre especificaciones e implementacion.
+* Asociacion: Describe la conexion entre dos instancias de la clase
+* Depencia: Relacion entre dos elementos del modelo 
+* Generalizacion: Relacion entre especificos y descripciones mas generales, usado por herencia y polimorfismo
+* Relacion: Relacion entre especificaciones e implementacion.
 
-**Design Patterns **
+**Patrones de Diseño**
 
-What is a pattern
+`Que es un patron de diseño?`
 
 •Is a discernible regularity in the world or in a manmade design
 •One thing an expert designer know no to do is solve every problem from first principles
@@ -880,6 +880,34 @@ An expression tree is a binary tree with the following properties:
 * Every subtree is a subexpression which its root is an operator
 
 Mostly used in compilers to represent the programming language expressions in memory
+
+
+**Grafos**
+
+Grafos son generales en estructuras de datos que tienen una amplia gama de aplicaciones
+
+* Sociologia
+* Quimica
+* Geografia 
+* Ingeniería Electrica
+
+Un grafo G grupos fisicamente juntos o entidades conceptuales.
+
+Un grafo esta compuesto de:
+
+* Vertices, nodos o puntos que representan relaciones entre entidades
+* Bordes, arcos o lineas que representan relaciones entre nodos
+
+Un grafo es denotado como G={V,A}
+
+Un grafo puede ser dirigido o no dirigido
+
+`Conceptos y definiciones`
+
+An edge puede tener un peso asociado denotando una magnitud asociada con la relación.
+
+Grafos con peso establecidos en los bordes se pueden llamar grados con peso.
+
 
 
 
