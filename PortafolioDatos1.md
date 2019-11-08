@@ -924,6 +924,8 @@ Un grafo esta conectado si el camino entre cualquier par de nodos que lo compone
 
 Un grafo esta fuertemente conectado si el grafo esta conectado y es un dígrafo
 
+![](https://github.com/BrayanSolanoF/Datos1/blob/master/slide_9.jpg)
+
 `Los grafos pueden ser representados usando dos approaches diferentes:`
 
 * Usando un array bidimensional conocido como matriz adyacente
@@ -934,5 +936,14 @@ Eligiendo entre una representación o la otra depende de el tipo de array y las 
 
 
 
+`Lista de adyacencia `
+
+Una lista de adyacencia es una lista enlazada donde cada elemento representa un nodo de un grafo.
+
+Cada elemento contiene una lista de relaciones con otro nodo.
+
+`Grafos trasversales`
+
+Un grafo trasversal involucra visitar nodos accesibles empezando desde un nodo especifico
 
 
