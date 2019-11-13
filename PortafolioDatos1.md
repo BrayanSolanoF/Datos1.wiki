@@ -1023,5 +1023,8 @@ Un minimal spanning tree is a subset of the grafo que
 **Prim**
 
 
+**Kruskal**
+
+
 
  
