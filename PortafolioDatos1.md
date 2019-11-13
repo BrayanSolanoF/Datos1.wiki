@@ -976,6 +976,37 @@ DFS significa Profundidad Primera Búsqueda es una técnica basada en bordes. Ut
 Algoritmo Dijkstra encuentra el camino mas corto entre un nodo origen hacia todos los demás nodos en un grafo con pesos positivos.
 
 
+`Algoritmos de Grafos`
+
+**Floyd**
+
+El algoritmo de ruta más corta de todos los pares también se conoce como algoritmo Floyd-Warshall se utiliza para encontrar todo el problema de ruta más corta del par de un gráfico ponderado determinado. Como resultado de este algoritmo, generará una matriz, que representará la distancia mínima desde cualquier nodo a todos los demás nodos del gráfico.
+
+Al principio, la matriz de salida es la misma que la matriz de coste dada del gráfico. Después de eso, la matriz de salida se actualizará con todos los vértices k como vértice intermedio. 
+
+
+
+
+La complejidad temporal de este algoritmo es O(V3), aquí V es el número de vértices en graph.
+
+
+
+
+Entrada: la matriz de costes del gráfico
+
+Salida: matriz de todos los pares de trayectos más cortos.
+
+
+`Camino mas corto`
+
+Como calcular el camino mas corto entre dos pares de nodos
+* Se ejecuta el algoritmo de Dijkstra para cada nodo
+* Pero es una solución mas directa
+
+El algoritmo de Floyd calcula usando programación dinámica el camino mas corto para cada par de nodos.
+
+
+
 
 
 
