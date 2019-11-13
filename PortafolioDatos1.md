@@ -1006,9 +1006,17 @@ Como calcular el camino mas corto entre dos pares de nodos
 
 El algoritmo de Floyd calcula usando programación dinámica el camino mas corto para cada par de nodos.
 
+El algoritmo de Floyd representa el grafo com un peso en la matriz.
+
+Este algoritmo determina una nueva matriz de n*n elementos.
 
 
+**Minimal Spanning Tree**
 
+Un grafo no dirigido es usado como modelo simétrico relacionado entre varices de el grafo. Cualquier arco(V,W) de un grafo no dirigido es el mismo la arco(W,V)
 
+Una tarea común es determinar si para cualquier par de vertices.
+
+Un minimal spanning tree is a subset of the grafo que 
 
 
