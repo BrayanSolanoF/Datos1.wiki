@@ -1020,3 +1020,8 @@ Una tarea común es determinar si para cualquier par de vertices.
 Un minimal spanning tree is a subset of the grafo que 
 
 
+**Prim**
+
+
+
+ 
