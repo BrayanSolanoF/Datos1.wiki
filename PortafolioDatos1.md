@@ -990,6 +990,8 @@ La complejidad temporal de este algoritmo es O(V3), aquí V es el número de vé
 
 Entrada: la matriz de costes del gráfico
 
+![](https://github.com/BrayanSolanoF/Datos1/blob/master/Screen%20Shot%202019-11-13%20at%208.32.12%20AM.png)
+
 
 Salida: matriz de todos los pares de trayectos más cortos.
 
