@@ -982,17 +982,14 @@ Algoritmo Dijkstra encuentra el camino mas corto entre un nodo origen hacia todo
 
 El algoritmo de ruta más corta de todos los pares también se conoce como algoritmo Floyd-Warshall se utiliza para encontrar todo el problema de ruta más corta del par de un gráfico ponderado determinado. Como resultado de este algoritmo, generará una matriz, que representará la distancia mínima desde cualquier nodo a todos los demás nodos del gráfico.
 
+![](https://github.com/BrayanSolanoF/Datos1/blob/master/Screen%20Shot%202019-11-13%20at%208.30.59%20AM.png)
+
 Al principio, la matriz de salida es la misma que la matriz de coste dada del gráfico. Después de eso, la matriz de salida se actualizará con todos los vértices k como vértice intermedio. 
-
-
-
 
 La complejidad temporal de este algoritmo es O(V3), aquí V es el número de vértices en graph.
 
-
-
-
 Entrada: la matriz de costes del gráfico
+
 
 Salida: matriz de todos los pares de trayectos más cortos.
 
