@@ -1715,6 +1715,8 @@ Este algoritmo determina una nueva matriz de n*n elementos.
 
 **Minimal Spanning Tree**
 
+Un árbol de expansión mínimo (MST) o un árbol de expansión de peso mínimo es un subconjunto de los bordes de un gráfico no dirigido conectado ponderado por bordes que conecta todos los vértices juntos, sin ciclos y con el mínimo peso total posible del borde. Es decir, es un árbol de expansión cuya suma de pesos de borde es lo más pequeña posible. En términos más generales, cualquier gráfico no dirigido ponderado por bordes (no necesariamente conectado) tiene un bosque de expansión mínimo, que es una unión de los árboles de expansión mínimos
+
 Un grafo no dirigido es usado como modelo simétrico relacionado entre varices de el grafo. Cualquier arco(V,W) de un grafo no dirigido es el mismo la arco(W,V)
 
 Una tarea común es determinar si para cualquier par de vertices.
