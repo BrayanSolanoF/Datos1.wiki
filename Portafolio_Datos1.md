@@ -1723,6 +1723,8 @@ Una tarea común es determinar si para cualquier par de vertices.
 
 Un minimal spanning tree is a subset of the grafo que 
 
+![](https://github.com/BrayanSolanoF/Datos1/blob/master/Multiple_minimum_spanning_trees.svg.png)
+
 
 **Prim**
 
