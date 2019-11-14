@@ -1016,7 +1016,6 @@ El algoritmo de Kruskal es un ejemplo de algoritmo voraz.
 Un ejemplo de árbol expandido mínimo. Cada punto representa un vértice, el cual puede ser un árbol por sí mismo. Se usa el Algoritmo para buscar las distancias más cortas (árbol expandido) que conectan todos los puntos o vértices.
 
 
-
-
+![](https://github.com/BrayanSolanoF/Datos1/blob/master/Screen%20Shot%202019-11-13%20at%2010.24.44%20PM.png)
 
  
